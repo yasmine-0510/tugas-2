@@ -1,0 +1,64 @@
+[
+    {
+        "nama_member":"Freya Jayawardana",
+        "Tanggal Lahir":"13 Februari 2006",
+        "Tinggi ":"161",
+        "Golongan Darah":"B",
+        "Horoskop":"Aquarius",
+        "Tim":"dream"
+    },
+
+    {
+        "nama_member":"Adeline Wijaya",
+        "Tanggal Lahir":"01 September 2007",
+        "Tinggi ":"167",
+        "Golongan Darah":"B",
+        "Horoskop":"Virgo",
+        "Tim":"dream"
+    },
+
+    {
+        "nama_member":"Angelina Christy",
+        "Tanggal Lahir":"05 Desember 2005",
+        "Tinggi ":"167",
+        "Golongan Darah":"O",
+        "Horoskop":"Sagitarius",
+        "Tim":"passion"
+    },
+
+    {
+        "nama_member":"Catherina Vallencia",
+        "Tanggal Lahir":"21 Agustus 2007",
+        "Tinggi ":"162",
+        "Golongan Darah":"B",
+        "Horoskop":"Leo",
+        "Tim":"passion"
+    },
+
+    {
+        "nama_member":"Cornelia Vanisa",
+        "Tanggal Lahir":"26 Juli 2002",
+        "Tinggi ":"165",
+        "Golongan Darah":"O",
+        "Horoskop":"Leo",
+        "Tim":"passion"
+    },
+
+    {
+        "nama_member":"Fiony Alveria",
+        "Tanggal Lahir":"04 Februari 2002",
+        "Tinggi ":"165",
+        "Golongan Darah":"O",
+        "Horoskop":"Aquarius",
+        "Tim":"Love"
+    },
+
+    {
+        "nama_member":"Helisma Putri",
+        "Tanggal Lahir":"15 Juni 2000",
+        "Tinggi ":"165",
+        "Golongan Darah":"A",
+        "Horoskop":"Gemini",
+        "Tim":"dream"
+    }
+]
